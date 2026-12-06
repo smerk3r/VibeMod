@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "vibeopt",
+  "version": "${version}",
+  "name": "VibeOpt",
+  "description": "A client-side Minecraft optimization menu.",
+  "authors": ["vibecoder_", "smerk3r", "ItzRealJudeloww"],
+  "contact": {
+    "sources": "https://github.com/smerk3r/VibeMod",
+    "homepage": "https://t.me/vibecoderbaza"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.vibeopt.VibeOptClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
