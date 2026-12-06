@@ -1,7 +1,6 @@
 package dev.vibeopt;
 
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.ParticleStatus;
 import net.minecraft.client.CloudStatus;
 
 import java.io.IOException;
@@ -57,7 +56,6 @@ public final class VibeOptConfig {
 
     public static void apply(Minecraft client) {
         if (client.options == null) return;
-        client.options.particles().set(lowParticles ? ParticleStatus.MINIMAL : ParticleStatus.ALL);
         client.options.entityShadows().set(!noEntityShadows);
         client.options.cloudStatus().set(noClouds ? CloudStatus.OFF : CloudStatus.FANCY);
         client.options.renderDistance().set(renderDistance);
