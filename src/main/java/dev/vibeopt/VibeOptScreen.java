@@ -7,6 +7,7 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 
 import java.net.URI;
+import java.awt.Desktop;
 
 public final class VibeOptScreen extends Screen {
     private static final int PANEL_W = 440;
@@ -71,7 +72,7 @@ public final class VibeOptScreen extends Screen {
 
     private static void openLink(String url) {
         try {
-            Minecraft.getInstance().execute(() -> net.minecraft.Util.getPlatform().openUri(URI.create(url)));
+            if (Desktop.isDesktopSupported()) Desktop.getDesktop().browse(URI.create(url));
         } catch (Exception ignored) {
         }
     }
